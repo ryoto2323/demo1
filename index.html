@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumière Skin - Private Beauty Salon</title>
+    <meta name="description" content="もう、脱毛で迷わない。大人のための、美肌・オーダーメイド脱毛サロン「Lumière Skin」。" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": "Lumière Skin",
+      "image": "https://github.com/ryoto2323/Lumi-re-Skin---Private-Beauty-Salon/blob/main/a.png?raw=true",
+      "description": "銀座にある大人のための美肌・オーダーメイド脱毛サロン。",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "銀座 4-1-2",
+        "addressLocality": "Chuo Ward",
+        "addressRegion": "Tokyo",
+        "postalCode": "104-0061",
+        "addressCountry": "JP"
+      },
+      "telephone": "+81-3-1234-5678",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"],
+          "opens": "11:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday", "PublicHolidays"],
+          "opens": "10:00",
+          "closes": "20:00"
+        }
+      ],
+      "priceRange": "¥¥"
+    }
+    </script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              mincho: ['"Shippori Mincho"', 'serif'],
+              sans: ['"Noto Sans JP"', 'sans-serif'],
+              serif: ['"Cormorant Garamond"', 'serif'],
+            },
+            colors: {
+              canvas: '#F9F8F6', /* Ecru / Off-white base */
+              main: '#D8C6C6',   /* Dusty Pink */
+              accent: '#BFA588', /* Copper Gold */
+              text: '#4A4A4A',   /* Charcoal Gray */
+              'text-light': '#5D5D5D', 
+              sand: '#E6DDD3',
+              dark: '#2C2C2C',
+            },
+            letterSpacing: {
+              'tightest': '-0.02em',
+              'airy': '0.05em', 
+              'relaxed': '0.08em', 
+              'widest': '0.2em', 
+              'extreme': '0.45em',
+            },
+            lineHeight: {
+              'airy': '1.9', 
+              'extra-loose': '2.8',
+              'loose': '2.2',
+            },
+            animation: {
+              'fade-in': 'fadeIn 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+              'fade-in-up': 'fadeInUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+              'scroll-line': 'scrollLine 2.5s cubic-bezier(0.65, 0, 0.35, 1) infinite',
+              'float': 'float 10s ease-in-out infinite',
+              'float-delayed': 'float 12s ease-in-out infinite reverse',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(30px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              scrollLine: {
+                '0%': { transform: 'scaleY(0)', transformOrigin: 'top' },
+                '40%': { transform: 'scaleY(1)', transformOrigin: 'top' },
+                '40.1%': { transform: 'scaleY(1)', transformOrigin: 'bottom' },
+                '80%': { transform: 'scaleY(0)', transformOrigin: 'bottom' },
+                '100%': { transform: 'scaleY(0)', transformOrigin: 'bottom' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0) scale(1)' },
+                '50%': { transform: 'translateY(-20px) scale(1.05)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Noto Sans JP', sans-serif;
+        background-color: #F9F8F6;
+        color: #4A4A4A;
+        letter-spacing: 0.05em; 
+        line-height: 2.2;
+        font-weight: 300; 
+      }
+      /* Noise Texture Overlay for Organic Feel */
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 9999;
+        mix-blend-mode: multiply;
+      }
+      h1, h2, h3, .font-heading {
+        font-family: 'Shippori Mincho', serif;
+        letter-spacing: 0.15em; 
+        text-wrap: balance;
+        font-weight: 400; /* Light weight for elegance */
+      }
+      .vertical-text {
+        writing-mode: vertical-rl;
+        text-orientation: upright;
+      }
+      .phrase {
+        display: inline-block;
+      }
+
+      /* Hide default cursor on devices that support fine pointing (mouse) */
+      @media (pointer: fine) {
+        body, a, button, input, select, textarea {
+          cursor: none;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai",
+    "react": "https://esm.sh/react@18.3.1",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "lucide-react": "https://esm.sh/lucide-react@0.400.0?deps=react@18.3.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-canvas text-text antialiased selection:bg-accent selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
